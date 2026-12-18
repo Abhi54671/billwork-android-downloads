@@ -1,26 +1,29 @@
 # Billwork for Android
 
-[Download Billwork 1.12.58](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58/Billwork-Android-1.12.58.apk) · [SHA-256 checksum](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58/Billwork-Android-1.12.58.apk.sha256)
+These downloads are for **regular Billwork** only. If your app is called **Billwork AWS Pilot**, get the separate private AWS Pilot update from Billwork support. Installing regular Billwork will not move your Pilot records.
 
-## Before installing
+**Never uninstall Billwork or clear its storage to fix a signature error.** Finish any open entries before updating. Keep your company backup and confirm pending entries with your office.
 
-This download is for the regular Billwork app, package `in.billwork.mobile`, version 1.12.58 (36). It supports Android 7.0 or later. It is a direct APK download and does not update Billwork AWS Pilot.
+## Choose the correct download
 
-- Save your work and confirm any pending entries have reached your company records. Keep your current backup.
-- If you use **Billwork AWS Pilot**, stay in that app. Installing regular Billwork separately will not move your account or pending entries.
-- If you already use regular Billwork, open the APK on the same Android profile and choose **Update**. If you expected an update and Android asks you to install a separate app, stop.
-- If Android reports a signature conflict, an incompatible package or a failed update, **keep your existing installation**. Do not uninstall Billwork, clear its storage or enter the same vouchers again. Ask Billwork support to check the installed build.
-- For a first installation, open the APK, allow installation from the browser or file manager if Android asks, and turn that permission back off afterwards. Keep Play Protect enabled.
-- After updating, open your usual company and check Day Book and pending entries.
+Try build 38 first. Use build 37 only for a signing conflict with an older installation. This change is permanent. On Android 9 through 12, [Google advises against key rotation](https://source.android.com/docs/security/features/apksigning/v3). Contact Billwork support for a matching-key update if you prefer to keep the existing signing key.
 
-## What changed
+1. **New installation or existing owner-signed app** — [Download Billwork 1.12.58 build 38](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58-38/Billwork-regular-1.12.58-38.apk). Open the downloaded APK. For an existing installation select **Update**.
+2. **An older regular Billwork installation reports a signature conflict on Android 9 or later** — [Download the one-time signing update, build 37](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58-38/Billwork-regular-1.12.58-37.apk). Open it in the same phone profile. Choose **Update**, open Billwork and check your usual company and waiting entries. Then install [build 38](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58-38/Billwork-regular-1.12.58-38.apk). This switches supported legacy installations to Billwork’s owner signing key. Older signing keys cannot be used to roll it back.
+3. **Android 7 or 8 with a signature conflict** — These versions do not support key rotation. Contact Billwork support for an update matching your original certificate. Do not use build 37.
+4. **If the update is refused or Android offers to install a separate copy**, stop and keep your original app. Contact Billwork support with your app name, version and Android version. Do not share your PIN or OTP. Do not re-enter existing transactions.
 
-- Saved orders and delivery notes can appear in Day Book and recent lists before Tally sync.
-- Saved documents support PDF preview and printing while waiting for Tally.
-- The offline queue counts pending work without loading every document into memory.
+Only use your usual Android profile. If prompted, allow installation from your browser or file manager temporarily and turn that permission back off afterwards. Keep Play Protect enabled.
 
-## Verify this release
+## What's included
 
-The APK SHA-256 is `513a5614bb70cf9b4535f417d3608dea26c4431afc55e2fe940e5d02dbcf9295`.
+Saved orders and delivery notes in Day Book and recent lists, PDF output while waiting for Tally, and faster counting of offline work.
 
-The Billwork signing certificate SHA-256 is `C3:6E:69:C4:D5:CF:B0:38:DA:79:92:97:0D:53:6A:88:D8:A2:7E:38:E2:10:66:FF:CE:D4:F7:04:C8:83:8C:EA`.
+## Verify the files
+
+Both downloads are for package `in.billwork.mobile`. The current signing certificate SHA-256 is `C3:6E:69:C4:D5:CF:B0:38:DA:79:92:97:0D:53:6A:88:D8:A2:7E:38:E2:10:66:FF:CE:D4:F7:04:C8:83:8C:EA`.
+
+- [Build 38 SHA-256](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58-38/Billwork-regular-1.12.58-38.apk.sha256) · Android 7 or later
+- [Build 37 SHA-256](https://github.com/Abhi54671/billwork-android-downloads/releases/download/v1.12.58-38/Billwork-regular-1.12.58-37.apk.sha256) · Android 9 or later, one-time transition for the supported legacy certificate
+
+These are direct downloads. Opening this page does not install anything automatically.
